@@ -8,6 +8,7 @@ fn check_cyclic(module: i32) {
         is_cyclic_u_module
     );
 }
+//test
 fn main() {
     let range_n = 150;
     let module = 40;
